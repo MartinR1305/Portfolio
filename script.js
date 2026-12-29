@@ -17,7 +17,7 @@ const translations = {
            ------------------------------------------------------------------------------------- ABOUT ----------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
         name:           "MARTIN RECHER",
-        job:            "Développeur / Ingénieur Jeux Vidéo — C++ / Unreal Engine",
+        job:            "Ingénieur / Développeur — C++ / Unreal Engine",
         about_title:    "À propos de moi",
         about_p1:       "Passionné par le jeu vidéo depuis petit, j’ai grandi à travers de nombreux univers qui m’ont offert de superbes souvenirs et émotions, que ce soit seul ou partagées avec des ami(e)s.",
         about_p2:       "Aujourd’hui, en tant que développeur / ingénieur en jeux vidéo, mon objectif est de contribuer à la création de jeux capables de transmettre des émotions, de marquer les joueurs et de leur offrir, à leur tour, des moments mémorables à travers les projets auxquels je participe.",
@@ -144,17 +144,35 @@ const translations = {
            ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
         experience_title:   "Expériences professionnelles",
     
-        exp_1_title:    "Ingénieur Développeur C++ / Unreal Engine (Stage)",
+        exp_1_title:    "Ingénieur Développeur C++ / Unreal Engine (Stage & CDD)",
         exp_1_company:  "CORYS - Unité Transport",
-        exp_1_date:     "Juillet 2025 — Janvier 2026",
+        exp_1_date:     "Juillet 2025 — Janvier 2027",
         exp_1_location: "Grenoble, France",
-        exp_1_desc:     "Tantum autem cuique tribuendum, primum quantum ipse efficere possis, deinde etiam quantum ille quem diligas atque adiuves, sustinere.",
+        exp_1_desc:
+        `
+            <p>
+                Lors de mon stage de fin d’études chez CORYS, à Grenoble, poursuivi par un CDD, j’ai intégré les équipes de l’unité Transport. Ma mission principale consistait à développer et améliorer des outils sous Unreal Engine 5 (UE5) afin de faciliter le travail quotidien des équipes de production. J’ai également assuré la maintenance des outils existants, leur optimisation et la résolution de problématiques techniques.
+            </p>
+
+            <p>
+                Cette expérience m’a permis d’approfondir mes compétences sur Unreal Engine 5 et de gagner en autonomie dans la gestion de problématiques techniques. La collaboration quotidienne avec différents corps de métier m’a également appris à mieux comprendre les besoins des équipes, à communiquer efficacement et à concevoir des outils adaptés à leurs usages.
+            </p>
+        `,
 
         exp_2_title:    "Développeur IA & Logiciel (Stage)",
         exp_2_company:  "CHRU Tours (Hôspital)",
         exp_2_date:     "Juin 2024 — Août 2024",
         exp_2_location: "Tours, France",
-        exp_2_desc:     "Tantum autem cuique tribuendum, primum quantum ipse efficere possis, deinde etiam quantum ille quem diligas atque adiuves, sustinere.",
+        exp_2_desc: 
+        `
+            <p>
+                Dans le cadre de ma quatrième année d’études, j’ai poursuivi un projet collectif en collaboration avec les équipes médicales du CHRU de Tours. Nous avons développé une extension pour le logiciel d’annotation médicale QuPath, en Java et JavaFX, ainsi qu’une intelligence artificielle capable d’identifier les zones cellulaires viables et nécrosées sur des images médicales. Nous avons également travaillé à l’optimisation de ses performances.
+            </p>
+
+            <p>
+                Cette expérience m’a permis de développer mes compétences en programmation et en intelligence artificielle, tout en découvrant les applications du numérique dans le domaine médical. Les échanges avec les médecins m’ont appris à mieux comprendre les besoins métier, à adapter mes solutions techniques et à travailler dans un environnement pluridisciplinaire.
+            </p>
+        `,
 
         /* ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------ PROJETS ---------------------------------------------------------------------------------
@@ -163,10 +181,85 @@ const translations = {
         projects_school:    "Projets scolaires",
         projects_personal:  "Projets personnels",
         projects_view:      "Voir le projet",
-    
-        proj_1_title: "Projet de session d'automne - Rocket Race",
-        proj_1_date: "Octobre 2024 - Décembre 2024",
+
+        proj_1_title: "Projet de session d'hiver - Dubious Activites",
+        proj_1_date: "Janvier 2025 - Mai 2025",
         proj_1_desc: `
+        <p>
+            Jeu vidéo d'infiltration développé sur <strong>Unreal Engine 5</strong> dans le cadre de la session d'hiver du parcours du DDJV de l'Université de Sherbrooke.
+
+            <br>
+            <br>
+
+            Le jeu oppose deux équipes lors de quatre manches de cinq minutes, réparties sur deux cartes différentes. À chaque manche, une équipe attaque en accomplissant des objectifs pour marquer des points, tandis que l'autre défend en tentant de les en empêcher. L'équipe ayant cumulé le plus de points à l'issue des quatre manches remporte la partie. Chaque joueur choisit une classe pour deux manches, disposant de deux pouvoirs complémentaires autour d'un même thème : un pouvoir principal et un pouvoir secondaire. Enfin, deux gadgets sont proposés à chaque manche, permettant aux joueurs d'adapter leur équipement et leur stratégie aux différentes situations.
+           
+            <br>
+            <br>
+
+            Dans le cadre de ce projet, j’ai contribué au développement de la majorité des <strong>pouvoirs et gadgets</strong>, des <strong>interfaces utilisateur</strong>, du <strong>lobby</strong> ainsi que de la <strong>boucle de gameplay</strong>.        
+        <p/>
+
+        <p>
+            Projet réalisé en équipe avec
+            <a href="https://www.linkedin.com/in/fannydesjardins/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Fanny Desjardins,
+            </a>
+             
+            <a href="https://www.linkedin.com/in/joris-casin/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Joris Casin,
+            </a>
+
+            <a href="https://www.linkedin.com/in/lucas-chatellier/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Lucas Chatellier,
+            </a>
+
+            <a href="https://www.linkedin.com/in/valarieraxel/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Axel Valarier,
+            </a>
+            et
+            <a href="https://www.linkedin.com/in/olivier-blot-veillon/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Olivier Blot-Veillon.
+            </a>
+
+            <br>
+
+            Sous la supervision et l'enseignement de
+            <a href="https://www.linkedin.com/in/mathieucharron/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Matthieu Charron
+            </a>
+            et 
+            <a href="https://www.linkedin.com/in/cbrunel/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Constant Brunel
+            </a>
+        </p> 
+
+        <p>
+            <a href="https://www.youtube.com/watch?v=y_d7LVCTl6g"
+               target="_blank"
+               rel="noopener noreferrer">
+                Vidéo gameplay.
+            </a>
+        </p>
+
+        `,
+    
+        proj_2_title: "Projet de session d'automne - Rocket Race",
+        proj_2_date: "Octobre 2024 - Décembre 2024",
+        proj_2_desc: `
         <p>
             Jeu vidéo de course de voiture développé avec <strong>DirectX11</strong> et <strong>PhysX</strong> dans le cadre de la session d'automne du parcours du DDJV de l'Université de Sherbrooke.
             <br>
@@ -210,11 +303,15 @@ const translations = {
                 Jean-Phillip Desjardins.
             </a>
         </p> 
+
+        <p>
+            <a href="https://www.youtube.com/watch?v=WZbpfEnJUI4"
+               target="_blank"
+               rel="noopener noreferrer">
+                Vidéo gameplay.
+            </a>
+        </p>
         `,
-    
-        proj_2_title: "Projet Personnel IA",
-        proj_2_date: "2024",
-        proj_2_desc: "Projet personnel explorant l’IA et les comportements avancés dans Unreal Engine.",
 
         /* ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------- GAMES ----------------------------------------------------------------------------------
@@ -231,13 +328,13 @@ const translations = {
         
         contact_email_label: "Email",
         contact_location_label: "Localisation",
-        contact_location_value: "Tours, France",
+        contact_location_value: "Grenoble, France",
         contact_phone_label: "Téléphone",
         
         contact_linkedin: "Mon LinkedIn",
         
         contact_availability_label: "Disponibilité",
-        contact_availability_value: "Disponible dès mars 2026",
+        contact_availability_value: "Mars 2027",
            
     },
 
@@ -382,6 +479,7 @@ const translations = {
         /* ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
            ---------------------------------------------------------------------------------- EXPERIENCES -------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
+
         experience_title: "Professional Experience",
         nav_experience: "Experience",
     
@@ -400,6 +498,7 @@ const translations = {
         /* ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------ PROJETS ---------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
+           
         nav_projects: "Projects",
         projects_title: "My Projects",
         projects_school: "School Projects",
