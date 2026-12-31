@@ -899,6 +899,10 @@ html {
     object-fit      : cover;
 }
 
+.game-description {
+  margin-top: 15px;
+}
+
 .game-main-info h4 {
     margin          : 0;
 }

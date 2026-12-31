@@ -66,7 +66,7 @@ const translations = {
 
                     </li>
                     <br>
-                    <li> <strong>Gameplay</strong>, <strong>veille technologique</strong> en jeu vidéo & <strong>Unreal Engine</strong> — avec  <a  href="https://www.linkedin.com/in/mathieucharron/"
+                    <li> <strong>Gameplay</strong>, <strong>veille technologique</strong> en jeu vidéo et <strong>Unreal Engine</strong> — avec  <a  href="https://www.linkedin.com/in/mathieucharron/"
                                                                                                                                                     target="_blank"
                                                                                                                                                     rel="noopener noreferrer">
                                                                                                                                                         Matthieu Charron.
@@ -313,12 +313,122 @@ const translations = {
         </p>
         `,
 
+        proj_3_title: "Voyage - Jeu de mots",
+        proj_3_date: "Décembre 2025",
+        proj_3_desc: `
+        <p>
+            Le concept du jeu est inspiré d'un jeu que j'ai imaginé avec un ami lors de nos trajets en voiture : lorsqu'on croise un panneau indiquant le nom d'une ville, le but est de trouver le meilleur jeu de mots possible à partir de celui-ci.
+
+            Ce projet, à la fois simple et ludique, m'a permis de faire mes premiers pas sur Unity et surtout d'explorer la conception et la mise en place d'interfaces utilisateur.
+        </p>
+        `,
+
         /* ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------- GAMES ----------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
-        games_title:        "Avis Jeux Vidéo",
-        games_favorites:    "Mes jeux préférés",
-        games_recent:       "Jeux récents",
+        games_title:            "Avis Jeux Vidéo",
+        games_favorites:        "Mes jeux préférés",
+        games_recent:           "Jeux récents",
+
+        games_title_like:       "👍 Ce que j’ai adoré",
+        games_title_dislike:    "👎 Ce que j’ai moins aimé",
+
+
+        // Sekiro 
+    
+        sekiro_title:           "60 h · ⭐ 19/20 · Janvier 2026",
+        sekiro_description:    
+        `         
+        <p>
+            Un énorme coup de cœur, mon jeu préféré à ce jour ! La dynamique des combats, la satisfaction de réussir une parade parfaite et le plaisir de venir à bout d'un boss ont rendu l'expérience exceptionnelle du début à la fin.
+            <br>
+            Le combat final contre Isshin reste à ce jour mon affrontement de boss préféré parmi tous les jeux de type Souls-like auxquels j'ai joué.
+        </p>
+        `,
+
+        sekiro_pros: 
+        `
+            <li>La satisfaction de réaliser une parade.</li>
+            <li>La dynamique des combats.</li>
+            <li>La fluidité du gameplay.</li>
+            <li>La direction artistique asiatique.</li>
+            <li>La verticalité de la carte.</li>
+        `,
+        
+        sekiro_cons: 
+        `
+            <li>La satisfaction de réaliser une parade.</li>
+            <li>La dynamique des combats.</li>
+            <li>La fluidité du gameplay.</li>
+            <li>La direction artistique asiatique.</li>
+            <li>La verticalité de la carte.</li>
+        `,
+
+
+        // Inazuma Eleven
+
+        inazuma_title:           "110 h · ⭐ 15/20 · Depuis Novembre 2025",
+        inazuma_description:    
+        `         
+        <p>
+            Étant un grand fan de la franchise Inazuma Eleven, j'attendais cette sortie avec beaucoup d'impatience, d'autant plus que je n'avais pas touché à un jeu de la licence depuis l'époque de la DS.
+            <br>
+            Je n'ai pas été déçu. J'ai consacré une bonne partie du mois de décembre 2025 au jeu et j'ai particulièrement apprécié le mode Histoire, qui est une véritable claque, aussi bien par son scénario que par la qualité de ses cinématiques.
+            <br>
+            Cependant, le jeu finit par devenir répétitif d'un point de vue gameplay, notamment avec le mode Chronique, et je ne suis pas particulièrement fan du mode en ligne.
+            <br>
+            Je reviendrai certainement sur le jeu à l'avenir, avec pour objectif de décrocher le trophée Platine !
+        </p>
+        `,
+
+        inazuma_pros: 
+        `
+            <li>Cinématiques et musiques exceptionnelles en mode Histoire.</li>
+            <li>La narration du mode histoire.</li>
+            <li>Gameplay innovant par rapport aux précédents opus sur DS.</li>
+        `,
+        
+        inazuma_cons: 
+        `
+            <li>Distance d'affichage faible dans l'open world en mode Histoire.</li>
+            <li>Faire du pierre, feuille, ciseau une mécanique récurrente du jeu.</li>
+            <li>Introduction du mode histoire un peu longue.</li>
+            <li>En mode Histoire, lors du recrutement des 5 joueurs il faut faire QUINZE fois le même mini-jeu.</li>
+        `,
+
+
+        // AC Shadows
+        ac_shadows_title:           "100 h · ⭐ 12/20 · Novembre 2025",
+        ac_shadows_description:    
+        `         
+        <p>
+            Étant un grand fan de la franchise Assassin's Creed depuis petit, je m'étais toujours dit qu'un Assassin's Creed dans un Japon Féodal en incarnant un ninja sera le meilleur Assassin's Creed possible.
+            Et bien peut-être mais pas celui-ci en tout cas.
+            <br>
+            J'ai été globalement déçu par le jeu, autant par l'histoire que par le Gameplay.
+            <br>
+            Le jeu reste néanmoins très beau visuellement.
+        </p>
+        `,
+
+        ac_shadows_pros: 
+        `
+            <li>Très beau graphiquement avec les différentes saisons.</li>
+            <li>Très belles tenues.</li>
+            <li>Pouvoir changer de Gameplay entre Yasuke et Naoe. Même si pour moi Yasuke n'a rien à faire un jeu Assassin's Creed d'un point de vue Gameplay.</li>
+            <li>Combat Mitsuhide, l'alternation entre les deux personnages est agréable.</li>
+            <li>Arme BO dans le DLC.</li>
+        `,
+        
+        ac_shadows_cons: 
+        `
+            <li>Je ne comprends pas l'intêret des raretés de loots si c'est pour avoir un item "légendaire" au niveau 8.</li>
+            <li>Carte trop grande, trop de temps de déplacement.</li>
+            <li>Les combats de boss sont juste des sacs à PV.</li>
+            <li>Histoire plus que classique, histoire de vengance où il faut tuer tous les méchants.</li>
+            <li>Boss Yukari dans le DLC, un des pires rythmes que j'ai pu faire lors d'un combat de boss.</li>
+        `,
+
     
         /* ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
            ------------------------------------------------------------------------------------ CONTACTS --------------------------------------------------------------------------------
