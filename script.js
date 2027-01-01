@@ -398,6 +398,7 @@ const translations = {
 
 
         // AC Shadows
+
         ac_shadows_title:           "100 h · ⭐ 12/20 · Novembre 2025",
         ac_shadows_description:    
         `         
@@ -427,6 +428,93 @@ const translations = {
             <li>Les combats de boss sont juste des sacs à PV.</li>
             <li>Histoire plus que classique, histoire de vengance où il faut tuer tous les méchants.</li>
             <li>Boss Yukari dans le DLC, un des pires rythmes que j'ai pu faire lors d'un combat de boss.</li>
+        `,
+
+
+        // Dark Souls 3
+
+        ds3_title:           "71 h · ⭐ 17/20 · Septembre 2025",
+        ds3_description:    
+        `         
+        <p>
+            Ayant adoré le premier opus et un peu moins apprécié le deuxième, je me suis lancé dans ce dernier épisode de la franchise avec de grandes attentes, notamment parce qu'il est considéré comme le favori de la communauté.
+            <br>
+            Et je n'ai pas été déçu ! À mes yeux, il possède la meilleure direction artistique de toute la franchise. Un véritable régal du début à la fin, aussi bien visuellement que dans l'ambiance générale.
+            <br>
+            Je garde malgré tout une préférence pour Dark Souls I, probablement parce qu'il a été mon premier contact avec la licence et que le sentiment de découverte y était particulièrement fort.
+        </p>
+        `,
+
+        ds3_pros: 
+        `
+            <li>La direction artistique.</li>
+            <li>La bande son.</li>
+            <li>La fluidité des combats.</li>
+        `,
+        
+        ds3_cons: 
+        `
+            <li>Un peu trop linéaire par moment.</li>
+            <li>Les murs qui laissent passer les coups.</li>
+            <li>Des feux trop loins de certains boss.</li>
+        `,
+
+
+        // Mafia II
+
+        mafia2_title:           "83 h · ⭐ 15/20 · Septembre 2025",
+        mafia2_description:    
+        `         
+        <p>
+            J'avais déjà découvert ce jeu étant plus jeune et j'en gardais un très bon souvenir. Après y avoir rejoué, je trouve qu'il reste un excellent jeu, avec une histoire toujours aussi prenante.
+            <br>
+            Cependant, je trouve que son gameplay a quelque peu vieilli, notamment au niveau de sa prise en main et de ses mécaniques. C'est peut-être aussi dû au fait que j'ai récemment terminé le premier opus dans sa version remasterisée, ce qui a accentué cette impression.
+        </p>
+        `,
+
+        mafia2_pros: 
+        `
+            <li>Une histoire toujours aussi prenante.</li>
+            <li>Des personnages mémorables.</li>
+            <li>Une excellente bande-son.</li>
+        `,
+        
+        mafia2_cons: 
+        `
+            <li>Un gameplay qui a mal vieilli.</li>
+            <li>Des déplacements parfois rigides.</li>
+            <li>Une caméra parfois capricieuse.</li>
+        `,
+
+
+        // Dark Souls 2
+
+        ds2_title:           "92 h · ⭐ 14/20 · Août 2025",
+        ds2_description:    
+        `         
+        <p>
+            J'ai globalement beaucoup apprécié mon expérience sur Dark Souls II. Le jeu propose un univers intéressant, une bonne variété d'environnements et une aventure qui mérite largement d'être découverte.
+            <br>
+            Cependant, j'ai parfois trouvé la difficulté artificiellement élevée. Certains passages deviennent inutilement frustrants, notamment à cause du nombre parfois démesuré d'ennemis à affronter simultanément. J'ai eu plusieurs fois l'impression que la difficulté reposait davantage sur l'accumulation de mobs que sur de véritables défis de gameplay.
+            <br>
+            Malgré ces quelques défauts, j'ai pris beaucoup de plaisir à parcourir le jeu et il reste une très bonne expérience dans l'ensemble.
+        </p>
+        `,
+
+        ds2_pros: 
+        `
+            <li>La musique de Majula.</li>
+            <li>La multitude de chemin possible depuis Majula.</li>
+        `,
+        
+        ds2_cons: 
+        `
+            <li>Le tombeau des géants.</li>
+            <li>Les inconhérences entre les différentes biomes.</li>
+            <li>Beaucoup de boss oubliables.</li>
+            <li>Le boss de fin.</li>
+            <li>L'adaptabilité.</li>
+            <li>Trop de mobs à certains endroits.</li>
         `,
 
     
