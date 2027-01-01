@@ -493,7 +493,7 @@ const translations = {
         ds2_description:    
         `         
         <p>
-            J'ai globalement beaucoup apprécié mon expérience sur Dark Souls II. Le jeu propose un univers intéressant, une bonne variété d'environnements et une aventure qui mérite largement d'être découverte.
+            J'ai globalement apprécié mon expérience sur Dark Souls II. Le jeu propose un univers intéressant, une bonne variété d'environnements et une aventure qui mérite largement d'être découverte.
             <br>
             Cependant, j'ai parfois trouvé la difficulté artificiellement élevée. Certains passages deviennent inutilement frustrants, notamment à cause du nombre parfois démesuré d'ennemis à affronter simultanément. J'ai eu plusieurs fois l'impression que la difficulté reposait davantage sur l'accumulation de mobs que sur de véritables défis de gameplay.
             <br>
@@ -515,6 +515,82 @@ const translations = {
             <li>Le boss de fin.</li>
             <li>L'adaptabilité.</li>
             <li>Trop de mobs à certains endroits.</li>
+        `,
+
+
+        // Mafia I
+
+        mafia1_title:           "25 h · ⭐ 17.5/20 · Juillet 2025",
+        mafia1_description:    
+        `         
+        <p>
+            Un énorme coup de cœur ! J'ai énormément apprécié mon expérience notamment grâce à son histoire qui m'a captivé du début à la fin. L'écriture, les personnages et les événements s'enchaînent parfaitement et donnent vraiment envie de découvrir la suite.
+            <br>
+            Le jeu est également très beau visuellement et le gameplay modernisé apporte un vrai confort par rapport à l'opus original. Une très belle remasterisation qui permet de redécouvrir cette aventure dans d'excellentes conditions.
+            <br>
+            Mon seul véritable regret concerne la structure du jeu, découpée en chapitres même si les Mafia sont comme ça. J'aurais préféré une expérience davantage orientée open world, avec plus de liberté dans l'exploration de la ville et les activités annexes.
+            <br>
+            Malgré cela, Mafia reste une expérience que j'ai adorée et que je recommande sans hésiter !
+        </p>
+        `,
+
+        mafia1_pros: 
+        `
+            <li>Une histoire captivante du début à la fin.</li>
+            <li>Un gameplay modernisé et agréable.</li>
+            <li>Une ambiance mafieuse excellente.</li>
+        `,
+        
+        mafia1_cons: 
+        `
+            <li>Une structure en chapitres trop restrictive.</li>
+            <li>Un open world sous-exploité.</li>
+        `,
+
+
+        // Pico Park 2
+
+        picoPark2_title:           "6 h · ⭐ 15/20 · Mai 2025",
+        picoPark2_description:    
+        `         
+        <p>
+            Une excellente expérience en multijoueur ! Nous avons joué à 6 avec l'équipe Team Hortons à l'Université de Sherbrooke et avons passé une superbe soirée.
+            <br>
+            Pico Park 2 est un jeu simple à prendre en main, mais qui demande une bonne dose de communication, de coordination et surtout de patience ! Les nombreux niveaux nous ont offert de bons moments de réflexion, mais surtout de nombreux fous rires.
+        </p>
+        `,
+
+        picoPark2_pros: 
+        `
+            <li>Un jeu parfait pour jouer entre amis.</li>
+            <li>De nombreux fous rires et situations mémorables.</li>
+        `,
+        
+        picoPark2_cons: 
+        `
+            <li>Une expérience très dépendante du groupe.</li>
+        `,
+
+
+        // Gris
+
+        gris_title:           "7 h · ⭐ 14/20 · Janvier 2025",
+        gris_description:    
+        `         
+        <p>
+            Une très belle expérience ! GRIS est un jeu magnifique, avec une direction artistique qui m'a énormément plu. Le gameplay est assez simple, mais reste satisfaisant tout au long de l'aventure. Un jeu agréable à parcourir, qui mise avant tout sur son ambiance et sa beauté visuelle.
+        </p>
+        `,
+
+        gris_pros: 
+        `
+            <li>Une direction artistique magnifique.</li>
+            <li>Une superbe ambiance sonore.</li>
+        `,
+        
+        gris_cons: 
+        `
+            <li>Un manque de challenge à certains moments.</li>
         `,
 
     
